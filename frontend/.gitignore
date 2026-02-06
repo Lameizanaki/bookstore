@@ -1,0 +1,20 @@
+# dependencies
+node_modules
+
+# env files
+.env
+.env.local
+
+# build output
+.next
+dist
+build
+
+# logs
+*.log
+
+# prisma
+*.db
+
+# misc
+.DS_Store
